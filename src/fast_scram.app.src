@@ -5,10 +5,9 @@
     {applications, [
         kernel,
         stdlib,
-        crypto,
-        fast_pbkdf2
+        crypto
     ]},
-    {optional_applications, [fast_pbkdf2]},
+    {optional_applications, []},
     {env, []},
     {modules, []},
     {licenses, ["Apache-2.0"]},
